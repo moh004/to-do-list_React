@@ -1,0 +1,150 @@
+.to-do-list{
+    background-color: #111;
+    width: 410px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+}
+.complete-task{
+    border: 1.3px solid yellowgreen;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 1rem;
+    padding: 10px;
+}
+.h2-task{
+    font-size: 2rem;
+}
+.small-p{
+    margin-left: 5px;
+}
+.bg-task{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 1.5rem auto;
+    width: 135px;
+    height: 135px;
+    border-radius: 100%;
+}
+.task-num{
+    font-family:cursive;
+    color: #0a0909;
+    font-size: 3.5rem;
+}
+.input-task{
+    margin: 20px 15px 20px 0;
+    height: 30px;
+    background-color: #282e3d;
+    border: none;
+    border-radius: 5px;
+    color: #d47c38;
+    padding: 5px  10px;
+    font-size: 24px;
+    transition: ease-in-out 0.2s;
+}
+.input-task:hover{
+    border-radius: 15px;
+}
+.flex{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.bg-green{
+    color: rgb(245, 245, 245);
+    background-color: green;
+    border: none
+}
+.add-btn{
+    width: 40px;
+    height: 40px;
+    border-radius: 20px;
+    font-size: 35px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.add-btn:hover{
+    border-radius: 15px;
+}
+.list-action{
+    background-color: transparent;
+    font-size: 20px;
+    color: orange;
+    border: none;
+    margin: 5px;
+}
+.list-action:hover{
+    color: #979906;
+}
+.checkbox{
+    width: 20px;
+    height: 20px;
+    border-radius: 20px;
+}
+.ol-items{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.list-items{
+    margin: 1rem auto;
+    position: relative;
+    width: 84%;
+    display: flex;
+    align-items: center;
+    border: 1.5px solid orange;
+    padding: 10px 20px;
+}
+.list-items.complete{
+    text-decoration:line-through;
+    background-color: rgba(255, 0, 0, 0.744);
+}
+.the-task{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin: 10px;
+    width: 74%;
+    height: 40px;
+    background-color: transparent;
+    border: none;
+    color: rgb(222, 207, 141);
+    font-size: 16px;
+    padding-left: 5px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+}
+.flex-end{
+    position:absolute;
+    right: 0;
+    margin: 5px;
+}
+p{
+    margin: 5px
+}
+.edit:hover{
+    color: rgb(0, 13, 255);
+}
+.delete:hover{
+    color: red
+}
+.save-btn{
+    background-color: purple;
+    border: none;
+    padding: 10px;
+    border-radius: 10px;
+    color: white;
+    font-weight: 700;
+}
+.input-edit{
+    border: 2px dashed whitesmoke;
+    border-radius: 10px;
+}
+.edit-container{
+    display: flex;
+    position: relative;
+}
